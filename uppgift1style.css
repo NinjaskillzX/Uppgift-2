@@ -1,0 +1,45 @@
+/* vad gör jag */
+html {
+    background-color: lightgrey;
+    
+}
+body {
+    margin: auto;
+    max-width: 600px;
+    height: 600px;
+    background-color: azure;
+}
+h1 {
+    text-align:center;
+    color:purple;
+}
+
+ #billy{
+   color:darkred;
+   border-width: 1px;
+   border-radius: 5px;
+   height: 225px;
+    border-style: solid;
+    border-color:purple;
+ }
+ #bob{
+   color:darkgreen;
+   border-width: 1px;
+   border-radius: 5px;
+   height: 230px;
+   border-style: solid;
+   border-color:purple;
+ }
+ .two{
+    font-size: larger;
+ } 
+ .three{
+   font-size: smaller;
+ }
+#bob a{
+    text-decoration: line-through;
+ }
+ #bob .two a{
+    text-decoration-line: underline overline;
+    color: orange
+ }
